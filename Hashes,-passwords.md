@@ -1,0 +1,41 @@
+## Passwords
+
+```
+password
+q1w2e3r
+123456
+motdepasse
+vacances2025
+3qk2M6sz
+u4uQ388GhLth
+EpfbD2Ao6MCahWd2
+T7$fL9#pK2!qX5@m
+```
+
+## Hashes
+
+```
+5f4dcc3b5aa765d61d8327deb882cf99
+8db17a6399e0a83070591b1c0fdb1a93
+e10adc3949ba59abbe56e057f20f883e
+b6edd10559b20cb0a3ddaeb15e5267cc
+0329ec031eb446f7a991a7f9c58d2c8b
+89caa0609f01eb61a0d671e681f262b1
+00364fd72a67abeff15e45d858ee0afa
+6b3393f2ec4fa19d86860001e0477cbc
+ad9bc7d0dd49924dd3789992b51e3591
+```
+
+## Pre-computed
+
+```
+5f4dcc3b5aa765d61d8327deb882cf99:password
+8db17a6399e0a83070591b1c0fdb1a93:q1w2e3r
+e10adc3949ba59abbe56e057f20f883e:123456
+b6edd10559b20cb0a3ddaeb15e5267cc:motdepasse
+0329ec031eb446f7a991a7f9c58d2c8b:vacances2025
+89caa0609f01eb61a0d671e681f262b1:3qk2M6sz
+00364fd72a67abeff15e45d858ee0afa:u4uQ388GhLth
+6b3393f2ec4fa19d86860001e0477cbc:EpfbD2Ao6MCahWd2
+ad9bc7d0dd49924dd3789992b51e3591:T7$fL9#pK2!qX5@m
+```
