@@ -1,0 +1,37 @@
+- https://regex-generator.olafneumann.org/
+  - https://github.com/noxone/regex-generator
+- https://docs.rs/zxcvbn/latest/zxcvbn/enum.Score.html
+  - https://github.com/dropbox/zxcvbn
+- https://tdda.readthedocs.io/en/latest/rexpy.html
+  - https://www.tdda.info/introducing-rexpy-automatic-discovery-of-regular-expressions
+- https://xkcd.com/936/?correct=horse&battery=staple
+- https://www.hivesystems.com/blog/are-your-passwords-in-the-green
+- https://www.passwordmonster.com/
+- https://www.hivesystems.com/password-table
+- https://www.hivesystems.com/blog/nists-updated-password-security-guidance
+- https://www.security.org/how-secure-is-my-password/
+- https://csrc.nist.gov/pubs/sp/800/63/3/upd2/final
+- https://www.elsasoft.org/store-passwords-in-database/
+- https://stackoverflow.com/questions/1054022/best-way-to-store-password-in-database#1054033
+- https://www.geeksforgeeks.org/store-password-database/
+- https://www.mssqltips.com/sqlservertip/4037/storing-passwords-in-a-secure-way-in-a-sql-server-database/
+- https://hashcat.net/wiki/
+- https://github.com/cyclone-github/writeups/blob/main/Intro%20to%20Hash%20Cracking%20-%20Cyclone.pdf
+- https://github.com/cyclone-github/writeups/blob/main/Intro%20to%20Hash%20Cracking%20-%20Cyclone.pdf
+- https://github.com/n0kovo/awesome-password-cracking
+- https://www.youtube.com/watch?v=EfqJCKWtGiU
+- https://www.proxynova.com/tools/brute-force-calculator
+- https://www.bcrypt.fr/
+- https://en.wikipedia.org/wiki/Bcrypt
+- https://security.stackexchange.com/questions/131487/list-of-vulnerable-and-usable-hash-functions
+- https://www.authgear.com/post/password-hashing-how-to-pick-the-right-hashing-function
+- https://en.wikipedia.org/wiki/Password
+- https://www.betterbuys.com/estimating-password-cracking-times/
+- https://www.techrepublic.com/article/time-to-crack-your-password-guide/
+- https://tech.co/password-managers/how-long-hacker-crack-password
+- https://weakpass.com/
+- https://github.com/cyclone-github/writeups/blob/main/Intro%20to%20Hash%20Cracking%20-%20Cyclone.pdf
+- https://hashcat.net/wiki/
+- https://dev.to/bhavikgoplani/hashcat-vs-john-the-ripper-a-comparative-benchmarking-of-password-cracking-tools-26a4
+- https://medium.com/cyberscribers-exploring-cybersecurity/hashcat-vs-john-the-ripper-jtr-f207c34c5b1c
+- https://www.openwall.com/john/
