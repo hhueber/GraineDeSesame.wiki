@@ -63,3 +63,11 @@ Bcrypt, en revanche, est un algorithme de hachage plus moderne et plus sûr, sp�
 Bcrypt utilise un facteur de travail, ce qui signifie qu'il peut être configuré pour être plus lent et donc plus résistant aux attaques par force brute.
 
 Pour cette expérience, nous n'utiliserons pas de "sel", qui est une chaîne aléatoire ajoutée aux mots de passe avant hachage pour augmenter la sécurité.
+
+---
+
+"Pour ajouter une couche de sécurité supplémentaire, les sites utilisent une technique appelée \"salage\".",
+
+"Le salage consiste à ajouter une chaîne aléatoire unique, appelée \"sel\", à votre mot de passe avant de le hacher.",
+
+"Chaque utilisateur·trice a un sel différent, ce qui rend encore plus difficile la tâche des pirates informatiques pour deviner les mots de passe.",
